@@ -30,13 +30,14 @@
         {
             label1 = new Label();
             button1 = new Button();
+            label2 = new Label();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Trebuchet MS", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(247, 215);
+            label1.Location = new Point(256, 152);
             label1.Name = "label1";
             label1.Size = new Size(337, 38);
             label1.TabIndex = 0;
@@ -54,11 +55,22 @@
             button1.UseVisualStyleBackColor = false;
             button1.Click += button1_Click;
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Location = new Point(321, 229);
+            label2.Name = "label2";
+            label2.Size = new Size(201, 20);
+            label2.TabIndex = 2;
+            label2.Text = "Road to Software Engineer!";
+            // 
             // dashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 460);
+            Controls.Add(label2);
             Controls.Add(button1);
             Controls.Add(label1);
             FormBorderStyle = FormBorderStyle.None;
@@ -73,5 +85,6 @@
 
         private Label label1;
         private Button button1;
+        private Label label2;
     }
 }
